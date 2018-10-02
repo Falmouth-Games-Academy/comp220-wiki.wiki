@@ -1,0 +1,10 @@
+Welcome to the openGL resources wiki page!
+
+feel free to edit this page and add extra resources about openGL
+
+* https://learnopengl.com/Introduction
+* http://www.opengl-tutorial.org/
+* https://open.gl/
+*
+*
+*
