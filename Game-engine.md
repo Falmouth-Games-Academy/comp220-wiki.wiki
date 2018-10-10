@@ -3,7 +3,7 @@ The tutorials linked in the resources cover how one could go about creating a ga
 
 # Examples
 Example from Game Programming Patterns: Game Loop. Shows how you can handle variable frame rate.
-```double previous = getCurrentTime();
+```cpp double previous = getCurrentTime();
 double lag = 0.0;
 while (true)
 {
@@ -27,7 +27,7 @@ while (true)
 To get the current time in milliseconds you use the [chrono library](http://www.cplusplus.com/reference/chrono/high_resolution_clock/now/).
 
 ### Example using milliseconds in C++ with chrono and doubles.
-```
+```cpp
 #include <chrono>
 
 std::chrono::high_resolution_clock::time_point current = std::chrono::high_resolution_clock::now();
