@@ -19,7 +19,7 @@ Shadow mapping is performed by rendering a scene from the perspective of the lig
 [figure]
 
 Psuedocode:
-```
+```cpp
 // first pass, CPU
 switchToLightDepthBuffer();
 switchPerspective(lightPerspective);
