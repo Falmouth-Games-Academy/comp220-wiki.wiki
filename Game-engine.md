@@ -1,7 +1,7 @@
-#Description
+# Description
 The tutorials linked in the resources cover how one could go about creating a game engine.
 
-#Examples
+# Examples
 Example from Game Programming Patterns: Game Loop. Shows how you can handle variable frame rate.
 ```double previous = getCurrentTime();
 double lag = 0.0;
@@ -24,7 +24,7 @@ while (true)
 }
 ```
 
-#Resources
+# Resources
 [Game Programming Patterns: Game Loop](http://gameprogrammingpatterns.com/game-loop.html)
 [CREATE A GAME ENGINE: PART I SHADER MANAGER](http://in2gpu.com/2015/02/25/create-a-game-engine-part-i-shader-manager/)
 [CREATE A GAME ENGINE: PART II PREPARING OPENGL](http://in2gpu.com/2015/02/27/create-a-game-engine-part-ii-preparing-opengl/)
