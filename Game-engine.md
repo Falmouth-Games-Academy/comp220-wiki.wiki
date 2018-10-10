@@ -24,6 +24,16 @@ while (true)
 }
 ```
 
+To get the current time in milliseconds you use the [chrono library](http://www.cplusplus.com/reference/chrono/high_resolution_clock/now/)
+
+### Example using milliseconds in C++ with chrono and doubles
+```
+std::chrono::high_resolution_clock::time_point current = std::chrono::high_resolution_clock::now();
+		double elapsed = std::chrono::duration<double, std::nano>(current - previous).count();
+		std::chrono::high_resolution_clock::time_point previous = current;
+```
+Elapsed is a double so can be used as an offset like in the game loop example.
+
 # Resources
 [Game Programming Patterns: Game Loop](http://gameprogrammingpatterns.com/game-loop.html)
 
