@@ -3,7 +3,7 @@ The tutorials linked in the resources cover how one could go about creating a ga
 
 #Examples
 Example from Game Programming Patterns: Game Loop. Shows how you can handle variable frame rate.
-`double previous = getCurrentTime();
+```double previous = getCurrentTime();
 double lag = 0.0;
 while (true)
 {
@@ -21,7 +21,7 @@ while (true)
   }
 
   render();
-}`
+}```
 
 #Resources
 [Game Programming Patterns: Game Loop](http://gameprogrammingpatterns.com/game-loop.html)
