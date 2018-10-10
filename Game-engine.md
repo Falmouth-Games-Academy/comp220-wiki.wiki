@@ -21,7 +21,8 @@ while (true)
   }
 
   render();
-}```
+}
+```
 
 #Resources
 [Game Programming Patterns: Game Loop](http://gameprogrammingpatterns.com/game-loop.html)
