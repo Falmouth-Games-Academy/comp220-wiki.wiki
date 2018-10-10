@@ -26,8 +26,13 @@ while (true)
 
 # Resources
 [Game Programming Patterns: Game Loop](http://gameprogrammingpatterns.com/game-loop.html)
+
 [CREATE A GAME ENGINE: PART I SHADER MANAGER](http://in2gpu.com/2015/02/25/create-a-game-engine-part-i-shader-manager/)
+
 [CREATE A GAME ENGINE: PART II PREPARING OPENGL](http://in2gpu.com/2015/02/27/create-a-game-engine-part-ii-preparing-opengl/)
+
 [CREATE A GAME ENGINE: PART III GLUT](http://in2gpu.com/2015/03/02/create-a-game-engine-part-iii-glut/)
+
 [CREATE A GAME ENGINE: PART IV SCENE MANAGER](http://in2gpu.com/2015/03/04/create-a-game-engine-part-iv-scene-manager/)
+
 [CREATE A GAME ENGINE: PART V RENDERING](http://in2gpu.com/2015/03/06/create-a-game-engine-part-v-rendering/)
