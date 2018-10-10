@@ -24,10 +24,12 @@ while (true)
 }
 ```
 
-To get the current time in milliseconds you use the [chrono library](http://www.cplusplus.com/reference/chrono/high_resolution_clock/now/)
+To get the current time in milliseconds you use the [chrono library](http://www.cplusplus.com/reference/chrono/high_resolution_clock/now/).
 
 ### Example using milliseconds in C++ with chrono and doubles.
 ```
+#include <chrono>
+
 std::chrono::high_resolution_clock::time_point current = std::chrono::high_resolution_clock::now();
 double elapsed = std::chrono::duration<double, std::nano>(current - previous).count();
 std::chrono::high_resolution_clock::time_point previous = current;
