@@ -13,5 +13,3 @@ https://www-gdcvault-com.ezproxy.falmouth.ac.uk/play/1025312/-World-of-Warships-
 ### Far Cry 5 water rendering
 
 https://www-gdcvault-com.ezproxy.falmouth.ac.uk/play/1025033/Advanced-Graphics-Techniques-Tutorial-Water
-
-https://www-gdcvault-com.ezproxy.falmouth.ac.uk/play/1025555/Advanced-Graphics-Techniques-Tutorial-Water
