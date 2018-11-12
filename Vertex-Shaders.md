@@ -4,6 +4,10 @@
 
 > Vertex shaders typically perform transformations to post-projection space, for consumption by the Vertex Post-Processing stage. They can also be used to do per-vertex lighting, or to perform setup work for later shader stages.
 
+In simpler terms: The vertex shader can apply transformations to the vertices of a mesh/model. With it you could create simple animations, or do interesting mesh deformations such as cloth physics, snow/sand trails and other cool effects.
+
+Look at: [Skeletal animation or deformation](https://github.com/Falmouth-Games-Academy/comp220-wiki/wiki/Skeletal-animation-or-deformation) on the wiki for more info about mesh deformation for animation with bones
+
 ## How they Work
 
 
