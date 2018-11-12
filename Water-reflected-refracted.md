@@ -13,3 +13,14 @@ https://www-gdcvault-com.ezproxy.falmouth.ac.uk/play/1025312/-World-of-Warships-
 ### Far Cry 5 water rendering
 
 https://www-gdcvault-com.ezproxy.falmouth.ac.uk/play/1025033/Advanced-Graphics-Techniques-Tutorial-Water
+
+## ACM
+
+### Large-scale water simulation based on spherical projected grid (SPG)
+
+https://dl-acm-org.ezproxy.falmouth.ac.uk/citation.cfm?id=2669002
+
+### Large-scale interactive water simulation with directional waves
+
+https://dl-acm-org.ezproxy.falmouth.ac.uk/citation.cfm?id=3098916
+
