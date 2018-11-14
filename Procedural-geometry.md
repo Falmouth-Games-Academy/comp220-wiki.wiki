@@ -22,9 +22,8 @@ Procedural geometry generation is a method to automatically create a set of comp
 You can make fractal in 3D space as well. Common example is the **Menger sponge**. The rules are: you create a cube, then divide every faces of the cube into 9 squares (this will sub-divide the cube into 27 smaller pieces), remove the small cube on the center each face, remove the cube at the very center of the sphere too, and repeat the same procedure for the remaining cubes.
   
 
-
-
-Another famous example that has some physical resemblances to the nature is the Koch snowflake, as shown in figure below. I'll leave it to you to figure out the rules to achieve such shape.
+**## # How this relates to my project**
+Procedural geometry is central to my project, as my 3D scene will contain morphing 3D shapes that the user can interact with. 
 
 ![](https://en.wikipedia.org/wiki/Sierpinski_triangle#/media/File:Random_Sierpinski_Triangle_animation.gif)
               
