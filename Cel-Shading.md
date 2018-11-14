@@ -6,6 +6,7 @@ Conventional (smooth) lighting values are calculated for each pixel and then qua
 The first video game to make use of cel-shading, was SEGA’s Jet Set Radio, released for the Dreamcast in June of 2000.
 Since then over 250 video games rendered in cel-shading style have been released including several notable modern games like those in the Borderlands series, the Ōkami series, as well as The Legend of Zelda: The Wind Waker.
 
+### Shader samples
 Vertex Shader:
 ```cpp
 varying vec3 normal;
@@ -41,8 +42,11 @@ void main()
 }
 ```
 
-
-
+### Examples of cel-shaded graphics
+![Jet Set Radio, 2000 by Smilebit (SEGA)](https://raw.githubusercontent.com/Falmouth-Games-Academy/comp220-wiki/master/jetsetradio_550661.png)
+Jet Set Radio, 2000 by Smilebit (SEGA) (source: GameReactor - https://www.gamereactor.eu/images/?textid=46341&id=550661 Accessed: 14/11/2018)
+![Okami, 2005 by Clover Studios (Capcom)](https://raw.githubusercontent.com/Falmouth-Games-Academy/comp220-wiki/master/Okami_HD_screens01_png_jpgcopy-FINAL.jpg)
+Okami, 2005 by Clover Studios (Capcom) (source: Wired - https://www.wired.com/story/okami-hd-review/ Accessed: 14/11/2018)
 
 ### Resources
 * [Cel shading code example.](http://sunandblackcat.com/tipFullView.php?l=eng&topicid=15)
