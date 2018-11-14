@@ -1,7 +1,7 @@
 
 ![](https://www.quora.com/When-do-Menger-Sponges-quit-having-holes-cut-in-them)
 
-![Example](http://paulbourke.net/papers/joc2013/figure1.png)
+![](https://bp.io/fugu/old/gallery/fugu_plant.png)
 
 
 **# Procedural geometry**
