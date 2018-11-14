@@ -2,9 +2,7 @@
 [Perlin noise 3D](https://www.thingiverse.com/thing:27229)
 
 
-
-
-
+![Perlin noise application 3D geometric shape](https://naeimdesigntechnologies.files.wordpress.com/2013/11/noise-3d.jpg)
 ![video of Perlin noise applications](https://www.youtube.com/watch?v=TZFv493D7jo)
 
 # **Definition **
