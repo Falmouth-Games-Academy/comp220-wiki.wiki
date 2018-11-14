@@ -1,8 +1,10 @@
 
-**# Procedural geometry**
+![](https://www.quora.com/When-do-Menger-Sponges-quit-having-holes-cut-in-them)
 
 ![Example](http://paulbourke.net/papers/joc2013/figure1.png)
 
+
+**# Procedural geometry**
 Procedural geometry generation is a method to automatically create a set of complex shape(s) using certain set of rules or algorithms. One of the most common example is Fractal generation.
 
 
