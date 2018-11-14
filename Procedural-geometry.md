@@ -10,8 +10,8 @@
 ![](https://bp.io/fugu/old/gallery/fugu_plant.png)
 
 
-**# Procedural geometry**
-Procedural geometry generation is a method to automatically create a set of complex shape(s) using certain set of rules or algorithms. One of the most common example is Fractal generation.
+#** Procedural geometry**
+Procedural geometry generation is a method to automatically create a set of complex shape(s) using certain set of rules or algorithms. One of the most common example is Fractal generation. 
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR40Z0YVni3ZaIOE5RI3QntK8feRKF7c51J4E2z9Ueh9RSTU70uMA)
 ![](https://cp4space.files.wordpress.com/2013/05/tetrahedron.png)
@@ -23,7 +23,7 @@ You can make fractal in 3D space as well. Common example is the **Menger sponge*
   
 
 **#  How this relates to my project#**
-Procedural geometry is central to my project, as my 3D scene will contain morphing 3D shapes that the user can interact with. 
+Procedural geometry is central to my project, as my 3D scene will contain morphing 3D shapes that the user can interact with. I am very interested in using pure geometric shapes that reflect 'natural' forms and patterns found in the natural world, rather than artist interpretations. 
 
 ![](https://en.wikipedia.org/wiki/Sierpinski_triangle#/media/File:Random_Sierpinski_Triangle_animation.gif)
               
