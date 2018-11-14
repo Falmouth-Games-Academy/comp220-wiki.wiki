@@ -1,3 +1,8 @@
+
+![Menger spounge](https://img00.deviantart.net/b94e/i/2010/211/a/f/dodecahedron___menger_sponge_by_krzysztofmarczak.png)
+
+
+
 ![](https://cp4space.files.wordpress.com/2013/05/tetrahedron.png)
 
 
