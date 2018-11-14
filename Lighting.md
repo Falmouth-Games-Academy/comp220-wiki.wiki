@@ -17,7 +17,8 @@ Point lights are usually defined by a point, radius and colour. A shader can tes
 
 # Example
 ## Shader with ambient and directional lighting
-```layout(location = 0) in vec3 vertexPos;
+```cpp
+layout(location = 0) in vec3 vertexPos;
 layout(location = 1) in vec3 vertexNormal;
 
 out vec3 fragColour;
@@ -39,4 +40,5 @@ void main()
 
 	// Pass the lit colour to the fragment shdaer
 	fragColour = vertexColour * ambientLightColour + (directionalLightColour * lightFactor);
-}```
+}
+```
