@@ -6,4 +6,4 @@ feel free to edit this page and add extra resources about openGL
 * http://www.opengl-tutorial.org/
 * https://open.gl/
 * https://www.khronos.org/opengl/wiki/Main_Page
-* http://glslsandbox.com/)http://glslsandbox.com/
+* http://glslsandbox.com/
