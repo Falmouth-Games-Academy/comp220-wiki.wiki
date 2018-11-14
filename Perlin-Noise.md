@@ -12,6 +12,12 @@ The development of Perlin Noise has allowed computer graphics artists to better 
 
 Perlin did not apply for any patents on the algorithm, but in 2001 he was granted a patent for the use of 3D+ implementations of simplex noise for texture synthesis. Simplex noise has the same purpose, but uses a simpler space-filling grid. Simplex noise alleviates some of the problems with Perlin's "classic noise", among them computational complexity and visually-significant directional artifacts.[source wiki]
 
+![example 2](https://naeimdesigntechnologies.files.wordpress.com/2013/11/perlin-noise-3d.jpg)
+
+
+
 # **A break down of the Algorithm**
 
-https://www.khanacademy.org/computing/computer-programming/programming-natural-simulations/programming-noise/a/perlin-noiselow is a link to to a full description and implementation of the algorithm 
+[http://paulbourke.net/fractals/noise/](A break down and evaluation of Perlin noise )
+
+[https://flafla2.github.io/2014/08/09/perlinnoise.html](Second break down)
