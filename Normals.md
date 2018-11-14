@@ -21,3 +21,6 @@ Vector::Normalize() {
 ```
 
 It is very easy to change the length of a unit vector. For example, to make its length 5, you can simply multiply every component by 5. This makes unit vectors useful for gameplay logic; for example, acceleration, as you can easily choose how much you want to accelerate by.
+
+# Resources
+Guide to vectors and normals: http://sites.math.washington.edu/~king/coursedir/m445w04/notes/vector/normals-planes.html accessed: 14/11/2018
