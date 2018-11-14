@@ -3,7 +3,7 @@
 
 
 
-![](https://cp4space.files.wordpress.com/2013/05/tetrahedron.png)
+
 
 
 
@@ -14,6 +14,7 @@
 Procedural geometry generation is a method to automatically create a set of complex shape(s) using certain set of rules or algorithms. One of the most common example is Fractal generation.
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR40Z0YVni3ZaIOE5RI3QntK8feRKF7c51J4E2z9Ueh9RSTU70uMA)
+![](https://cp4space.files.wordpress.com/2013/05/tetrahedron.png)
 
 **Sierpinski triangle** for example, is a triangle fractal. It is formed by a set of simple rules: you create a triangle, then draw a triangle hole inside it from the center points of each of its side, then repeat the same procedure for the resulting triangles. If you do this for infinite number of times, a beautiful-looking Sierpinski triangle will be formed.
 
