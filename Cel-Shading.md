@@ -43,10 +43,18 @@ void main()
 ```
 
 ### Examples of cel-shaded graphics
-![Jet Set Radio, 2000 by Smilebit (SEGA)](https://raw.githubusercontent.com/Falmouth-Games-Academy/comp220-wiki/master/jetsetradio_550661.png)
-Jet Set Radio, 2000 by Smilebit (SEGA) (source: GameReactor - https://www.gamereactor.eu/images/?textid=46341&id=550661 Accessed: 14/11/2018)
+#### Jet Set Radio
+![Jet Set Radio, 2000 by Smilebit (SEGA)](https://raw.githubusercontent.com/Falmouth-Games-Academy/comp220-wiki/master/jetsetradio_550661.png)  
+_Jet Set Radio, 2000 by Smilebit (SEGA) (source: GameReactor - https://www.gamereactor.eu/images/?textid=46341&id=550661 Accessed: 14/11/2018)_  
+
+_Jet Set Radio_ is distinctive for being the first game using cel shading. Thin outlines are rendered around the characters but not the environment, and lighting is quantised to only two shades per surface.  
+
+The outlines are possibly achieved by rendering a slightly enlarged, black copy of the model over it. Inverse backface culling ignores the front polygons, so that the main model isn't obscured. Since the black model is slightly enlarged, this creates an appearance of an outline around the model.
+
 ![Okami, 2005 by Clover Studios (Capcom)](https://raw.githubusercontent.com/Falmouth-Games-Academy/comp220-wiki/master/Okami_HD_screens01_png_jpgcopy-FINAL.jpg)
-Okami, 2005 by Clover Studios (Capcom) (source: Wired - https://www.wired.com/story/okami-hd-review/ Accessed: 14/11/2018)
+_Okami, 2005 by Clover Studios (Capcom) (source: Wired - https://www.wired.com/story/okami-hd-review/ Accessed: 14/11/2018)_  
+
+_Okami_ is similar, except the outlines are much larger and cover not only the characters, but the environment as well. The slightly jagged effect of the outlines is most likely achieved by randomising the expansion of each vertex in the black model. This could be done by adding the [[normal|Normals]] vector multiplied by a random magnitude, effectively 'stretching' it out by an amount.  
 
 ### Resources
 * [Cel shading code example.](http://sunandblackcat.com/tipFullView.php?l=eng&topicid=15)
