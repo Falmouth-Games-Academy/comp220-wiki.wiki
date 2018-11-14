@@ -18,9 +18,9 @@ Another famous example that has some physical resemblances to the nature is the 
 
 ![](https://en.wikipedia.org/wiki/Sierpinski_triangle#/media/File:Random_Sierpinski_Triangle_animation.gif)
               
-**## Implementation of a sierpinski triangle**
+**# Implementation of a sierpinski triangle#**
 
-[http://www.oftenpaper.net/sierpinski.htm](Tutorial for creating sierpinski triangles)
+[http://www.oftenpaper.net/](resource )
 
 
 
