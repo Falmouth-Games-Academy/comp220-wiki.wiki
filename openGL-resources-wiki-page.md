@@ -9,5 +9,4 @@ feel free to edit this page and add extra resources about openGL
 
 **GL Sandbox **
 GL Sandbox is an open source website show casing different effects and their implementation.
-*http://glslsandbox.com/
-*
+[GLSandbox](http://glslsandbox.com/)http://glslsandbox.com/
