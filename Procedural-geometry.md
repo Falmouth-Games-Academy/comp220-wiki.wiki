@@ -23,7 +23,7 @@ You can make fractal in 3D space as well. Common example is the **Menger sponge*
   
 
 **#  How this relates to my project#**
-Procedural geometry is central to my project, as my 3D scene will contain morphing 3D shapes that the user can interact with. I am very interested in using pure geometric shapes that reflect 'natural' forms and patterns found in the natural world, rather than artist interpretations. 
+Procedural geometry is central to my project, as my 3D scene will contain morphing 3D shapes that the user can interact with. I am very interested in using pure geometric shapes that reflect forms and patterns found in the natural world, rather than artist interpretations. 
 
 ![](https://en.wikipedia.org/wiki/Sierpinski_triangle#/media/File:Random_Sierpinski_Triangle_animation.gif)
               
