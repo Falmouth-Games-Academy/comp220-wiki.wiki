@@ -6,7 +6,7 @@
 ![video of Perlin noise applications](https://www.youtube.com/watch?v=TZFv493D7jo)
 
 # **Definition **
-Perlin Noise was developed by Ken Perlin, a technique used to produce natural appearing textures on computer generated surfaces for motion picture visual and computer graphic effects.
+Perlin Noise was developed by Ken Perlin, a technique used to produce natural appearing textures on computer generated surfaces. Applications include computer graphics or visual effects for motion pictures.
 
 The development of Perlin Noise has allowed computer graphics artists to better represent the complexity of natural phenomena in visual (film) and computer graphics effects.
 
