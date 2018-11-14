@@ -1,5 +1,5 @@
 
-![](https://www.google.co.uk/url?sa=i&source=images&cd=&ved=2ahUKEwiR74rF2NPeAhVFbBoKHflfBaYQjRx6BAgBEAU&url=https%3A%2F%2F3dwarehouse.sketchup.com%2Fmodel%2F7000582f3959fc3fdc9b240c380bba3d%2F3D-Sierpinski-Triangle&psig=AOvVaw3crMQxti-hTqVs8k29-QOa&ust=1542277727420831)
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR40Z0YVni3ZaIOE5RI3QntK8feRKF7c51J4E2z9Ueh9RSTU70uMA)
 
 ![](https://bp.io/fugu/old/gallery/fugu_plant.png)
 
