@@ -42,6 +42,42 @@ void main()
 }
 ```
 
+### Silhouette Rendering
+To easily create a silhouette render you need to create an enlarged mesh. To do this we can use a shader to thats assigns a constant colour of the silhouette, and moves each vertex along the normal by the size of the required silhouette. Allow only back face rendering of this mesh.
+
+Below is a quick example of vertex and frag shaders for this technique.
+```cpp
+//////////////////////////////////
+// VERTEX SHADER /////////////////
+#version 330
+
+// vertex attributes layout(location = 0) in vec3 i_position;
+layout(location = 1) in vec3 i_normal;
+
+uniform mat4 u_mvp_mat; // model-view-projection matrix
+
+uniform float u_offset1; // offset along normal
+
+void main(void){
+   vec4 tPos   = vec4(i_position + i_normal * u_offset1, 1.0);
+   gl_Position	= u_mvp_mat * tPos;
+}
+
+//////////////////////////////////
+// FRAGMENT SHADER ///////////////
+#version 330
+
+uniform vec3 u_color1;
+
+layout(location = 0) out vec4 o_FragColor;
+
+void main(void){
+   o_FragColor = vec4(u_color1, 1.0);
+}
+```
+_Vertex/Fragment Shader (source: http://sunandblackcat.com/tipFullView.php?l=eng&topicid=15 Accessed: 16/11/2018)_  
+
+
 ### Examples of cel-shaded graphics
 #### Jet Set Radio
 ![Jet Set Radio, 2000 by Smilebit (SEGA)](https://raw.githubusercontent.com/Falmouth-Games-Academy/comp220-wiki/master/jetsetradio_550661.png)  
