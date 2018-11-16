@@ -1,7 +1,11 @@
-Welcome to the comp220-wiki wiki!
+### Welcome
+
+This wiki has been created and is maintained by second-years studying Computing for Games.
+
+The focus of the wiki is to provide community area for students to collect and discuss their research on computer graphics. 
 
 
-Potential topics
+### Potential topics
 * 3D Renderers
 * * OpenGL
 * * DirectX (9, 10/11, 12)
