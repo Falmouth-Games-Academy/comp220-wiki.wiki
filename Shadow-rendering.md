@@ -52,7 +52,7 @@ An older example of Shadow rendering. This effect was most likely achieved with 
 
 ### Resources
 [1] https://www.gamewatcher.com/news/2017-19-09-shadow-the-hedgehog-is-the-fourth-playable-character-in-sonic-forces, accessed 16/11/2018  
-[2] https://developer.nvidia.com/sites/all/modules/custom/gpugems/books/GPUGems/gpugems_ch09.html
+[2] https://developer.nvidia.com/sites/all/modules/custom/gpugems/books/GPUGems/gpugems_ch09.html  
 [3] http://ogldev.atspace.co.uk/www/tutorial40/tutorial40.html  
 [4] http://www.opengl-tutorial.org/intermediate-tutorials/tutorial-16-shadow-mapping/  
 [5] http://selan.jbcomptech.com:81/ev0206/nexus.php?x=videogames&s=sonicadv2  
