@@ -52,6 +52,98 @@ Next is seeing if there is a controller connected
 ![Joystick](https://raw.githubusercontent.com/Falmouth-Games-Academy/comp220-wiki/master/Joystick.jpg)
 (Source:https://www.rxbrad.com/2016/10/arcade-cabinetcontrol-panel.html)
 Above is what controls for arcade machines to be like but as gaming has evolved and been improved more types of controllers are now available, such as PlayStation and Xbox controllers which are hand held and not attached to the machine like old school joystick controls, some gamers still use Joystick controllers when playing fighting games but these are now improved upon such as being able to plug them into a PC via USB.
+
+```
+// Poll for the events which have happened in this frame
+		while (SDL_PollEvent(&event))
+		{
+			// Getting Controller inputs 
+			if (SDL_CONTROLLERAXISMOTION)
+			{
+                                // Which Controller it is
+				if (event.caxis.which == 0)
+				{
+					// Horizontal axis of left analog stick
+					if (event.caxis.axis == 0)
+					{
+                                                // Stick is left of Dead Zone
+						if (event.caxis.value < -32000)
+						{
+							//Move Camera Left
+						}
+                                                // Right of Dead Zone
+						else if (event.caxis.value > 32000)
+						{
+							//Move Camera Right
+						}
+					}
+                                        // Vertical axis of left analog stick
+					if (event.caxis.axis == 1)
+					{
+                                                // Stick is above Dead Zone
+						if (event.caxis.value < -32000)
+						{
+							//Move Player Forward
+						}
+                                                // Stick is below Dead Zone
+						else if (event.caxis.value > 32000)
+						{
+							//Move Player Backwards
+						}
+					}
+
+					// Horizontal axis of Right analog stick
+					if (event.caxis.axis == 3)
+					{
+                                                // Stick is left of Dead Zone
+						if (event.caxis.value < -32000)
+						{
+							// Rotate Camera Left
+						}
+                                                // Stick is right of Dead Zone
+						else if (event.caxis.value > 32000)
+						{
+							// Rotate Camera Right
+						}
+					}
+                                        // Vertical axis of Right analog stick
+					if (event.caxis.axis == 4)
+					{
+                                                // Stick is above Dead Zone
+						if (event.caxis.value < -32000)
+						{
+							// Rotate Camera Up
+						}
+                                                // Stick is below Dead Zone
+						else if (event.caxis.value > 32000)
+						{
+							// Rotate Camera Down 
+						}
+					}
+
+					// Left trigger
+					if (event.caxis.axis == 5)
+					{
+                                                // Trigger is pulled
+						if (event.caxis.value > 32000)
+						{
+                                                        // Do Something 
+						}
+					}
+					// Right trigger
+					if (event.caxis.axis == 2)
+					{
+                                                // Trigger is pulled
+						if (event.caxis.value > 32000)
+						{
+							// Do Something
+						}
+					}
+				}
+			}
+                }
+```
+
 ### Resources
 * [SDL GameController Wiki](https://wiki.libsdl.org/CategoryGameController)
 * [SDL_ControllerAxisEvent Wiki](https://wiki.libsdl.org/SDL_ControllerAxisEvent)
