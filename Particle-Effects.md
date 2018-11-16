@@ -12,7 +12,6 @@ There are four important attributes for a particle: Position, velocity, colour a
 * Colour is the colour of the particle. This will often be changed over time to simulate different effects, such as embers cooling as they rise from a fire.  
 * Life is the time it takes for single particle to decay and die.  
 
-![Particle Gif](https://cdn.tutsplus.com/gamedev/authors/daniel-church/preview.gif)
 
 ## Method
 
