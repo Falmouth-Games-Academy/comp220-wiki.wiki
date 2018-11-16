@@ -127,6 +127,19 @@ that are stored in the normals on each loop.  */
 }
 ```
 
+With this function created we can now load in a model, this example assumes the model is called model.obj.
+
+```cpp
+  vector<glm::vec4> model_vertices;
+  vector<glm::vec3> model_normals;
+  vector<GLushort> model_elements;
+  [...]
+  load_obj("model.obj", model_vertices, model_normals, model_elements);
+```
+We now have our arrays populated with the model data.
+These arrays can be sent to openGL using the GL_ARRAY_BUFFER and GL_ELEMENT_ARRAY_BUFFER.
+
+This page has taken the information from the two resource pages below and worked them into a hopefully more fitting guide to loading an obj file.
 
 ### Resources
 * [OpenGL Tutorial](http://www.opengl-tutorial.org/beginners-tutorials/tutorial-7-model-loading/)
