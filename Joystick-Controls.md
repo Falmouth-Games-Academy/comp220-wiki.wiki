@@ -1,4 +1,4 @@
-### Intoduction
+### Introduction
 Joystick controls for games are now expected in this day and age, below will be some coding examples and some game examples.
 
 ### Code Examples
