@@ -1,5 +1,5 @@
 ### Description
-A style of non-photorealistic rendering suggesting the hand-drawn appearance of a comic or cartoon.
+Cel shading (also known as toon shading) is a style of non-photorealistic rendering suggesting the hand-drawn appearance of a comic or cartoon.
 
 Conventional (smooth) lighting values are calculated for each pixel and then quantized to a small number of discrete shades to create the characteristic flat look – where the shadows and highlights appear as blocks of color rather than being mixed smoothly.
 
