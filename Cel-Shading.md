@@ -57,7 +57,7 @@ _Okami, 2005 by Clover Studios (Capcom) (source: Wired - https://www.wired.com/s
 _Okami_ is similar, except the outlines are much larger and cover not only the characters, but the environment as well. The slightly jagged effect of the outlines is most likely achieved by randomising the expansion of each vertex in the black model. This could be done by adding the [[normal|Normals]] vector multiplied by a random magnitude, effectively 'stretching' it out by an amount.  
 
 
-Comic Book Style Cel Shading
+###Comic Book Style Cel Shading
 ![Okami, 2005 by Clover Studios (Capcom)](https://raw.githubusercontent.com/Falmouth-Games-Academy/comp220-wiki/master/SpiderMan.jpg)
 
 Games such as Spider-man Ultimate used cel shading, but did it in a comic book style which fitted the game better.
