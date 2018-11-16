@@ -96,12 +96,15 @@ void RespawnParticle(Particle particle)
 [Source](https://learnopengl.com/In-Practice/2D-Game/Particles)  
 Note: The Update function does not need to change.
 
-### Code Examples
+## Code Examples
 https://learnopengl.com/In-Practice/2D-Game/Particles
 The following website has many code examples some are below
 
-Particle Attributes
-``` struct Particle {
+### Particle Attributes
+
+```C++
+struct Particle 
+{
     glm::vec2 Position, Velocity;
     glm::vec4 Color;
     GLfloat Life;
@@ -111,8 +114,9 @@ Particle Attributes
 };    
 ```
 
-Rendering shaders
-```
+### Rendering shaders
+
+```C++
 #version 330 core
 layout (location = 0) in vec4 vertex; // <vec2 position, vec2 texCoords>
 
@@ -131,8 +135,10 @@ void main()
     gl_Position = projection * vec4((vertex.xy * scale) + offset, 0.0, 1.0);
 }
 ```
-Fragment Shader
-```
+
+### Fragment Shader
+
+```C++
 #version 330 core
 in vec2 TexCoords;
 in vec4 ParticleColor;
@@ -145,6 +151,7 @@ void main()
     color = (texture(sprite, TexCoords) * ParticleColor);
 }  
 ```
+
 # Resources
 * [Particles/Instancing tutorial](http://www.opengl-tutorial.org/intermediate-tutorials/billboards-particles/particles-instancing/)
 * [LearnOpenGL Particles  Tutorial](https://learnopengl.com/In-Practice/2D-Game/Particles)
