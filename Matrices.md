@@ -1,14 +1,11 @@
 # Introduction
-A matrix is a two-dimensional grid of numbers. The size of the grid tends to depend on the dimensions you're working in. In 3D rendering, 4x4 matrixes are often used to represent transformations, enabling translations, scales, shears, and more to be combined into a neat grid of numbers. How it actually works is basically magic.
+A matrix (plural: _matrices_) is a multi-dimensional grid. In rendering, these are often used to refer to two-dimensional grids of numbers that represent 3D or 2D transformations. This is called a _transformation matrix_.
 
-# History
-Matrices were discovered around 12,000 BC when a stone-age caveman accidentally inserted a 144-million-year-old pterodactyl fossil into the bone drive of an ancient Windows computer [citation needed]. The subsequent chain reaction resulted in the universe being scaled down by about 5% on the vertical axis. This is why the Earth is slightly oval-shaped, an oblate spheroid to be precise, which apparently was also discovered that day.
-
-# Actual history
-I don't know tbh
+# Usages
+In 3D rendering, 4x4 matrices are often used to represent transformations, enabling translations, scales, shears, and more to be combined into a neat grid of numbers. The rows of numbers represent the X, Y and Z axes of the destination coordinate space.
 
 # How they work
-Matrices are organised in the following format:
+Matrices are organised in the following format [1]:
 
 ```
 (x) (y) (z) (w)
@@ -18,7 +15,7 @@ m31 m32 m33 m34
 m41 m42 m43 m44
 ```
 
-The values of matrices are often referenced in the format [row][column]. To transform any vector by the matrix, this calculation is used:
+The values of matrices are often referenced in the format [row][column]. To transform any vector by the matrix, this formula is used:
 
 ```
 out.x = in.x * m11 + in.y * m21 + in.z * m31 + in.w * m41
@@ -30,7 +27,7 @@ out.w = in.x * m14 + in.y * m24 + in.z * m34 + in.w * m44
 The layout of these multiplications means that each axis holds some combination. Except when performing projections, w is often simply defined as 1. This enables the fourth row of the matrix to be used for translations (a constant change in overall position).
 
 # The identity matrix
-The identity matrix is a matrix that holds no change in coordinates at all. In other words, x = x, y = y, z = z and w = w. Using the formula above, it is relatively easy to determine what this matrix will look like:
+The identity matrix is a matrix that holds no change in coordinates at all [2]. In other words, if a vector is transformed by an identity matrix, the X, Y and Z coordinates are set to themselves. Using the formula above, it is relatively easy to determine what this matrix will look like:
 
 ```
     mx1 mx2 mx3 mx4
@@ -41,3 +38,7 @@ m4x  0   0   0   1
 ```
 
 When this transformation is applied to a vector, it results in every axis becoming itself * 1 (plus a lot of zeros, which have no effect). This is why the identity matrix has no transforming effects.
+
+# Sources
+1. http://www.codinglabs.net/article_world_view_projection_matrix.aspx
+2. http://www.sharetechnote.com/html/EngMath_Matrix_AffineMapping.html#Identity
