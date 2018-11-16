@@ -93,7 +93,7 @@ void RespawnParticle(Particle particle)
 
 ```
 
-[Source](https://learnopengl.com/In-Practice/2D-Game/Particles)
+[Source](https://learnopengl.com/In-Practice/2D-Game/Particles)  
 Note: The Update function does not need to change.
 
 ### Code Examples
