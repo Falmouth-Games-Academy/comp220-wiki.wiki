@@ -112,3 +112,8 @@ Comic Book Style Cel Shading Unity Example - https://www.reddit.com/r/Unity3D/co
 * [Cel shading code example.](http://sunandblackcat.com/tipFullView.php?l=eng&topicid=15)
 * [Cel Shading tutorial.](http://nehe.gamedev.net/tutorial/cel_shading/25001/)
 * [Toon Shader](http://www.lighthouse3d.com/tutorials/glsl-12-tutorial/toon-shader-version-ii/)
+
+### See also
+- [[Fragment Shader|Fragment Shaders]]
+- [[Vertex Shader|Vertex Shaders]]
+- [[Shaders|Shaders]]
