@@ -1,3 +1,7 @@
+# General
+Water is hard to render, but there are some simple code examples for this. The example I give will be rendered with GLSL. It uses sine calculations - basically math. Here is the code example:
+https://jayconrod.com/posts/34/water-simulation-in-glsl
+
 # Resources
 Web OpenGL demo
 https://medium.com/@evanwallace/rendering-realtime-caustics-in-webgl-2a99a29a0b2c
