@@ -40,6 +40,5 @@ m4x  0   0   0   1
 When this transformation is applied to a vector, it results in every axis becoming itself * 1 (plus a lot of zeros, which have no effect). This is why the identity matrix has no transforming effects.
 
 # References
-[1] http://www.codinglabs.net/article_world_view_projection_matrix.aspx
-
-[2] http://www.sharetechnote.com/html/EngMath_Matrix_AffineMapping.html#Identity
+[1] http://www.codinglabs.net/article_world_view_projection_matrix.aspx  
+[2] http://www.sharetechnote.com/html/EngMath_Matrix_AffineMapping.html#Identity  
