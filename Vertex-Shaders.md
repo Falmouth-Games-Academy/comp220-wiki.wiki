@@ -8,9 +8,6 @@ In simpler terms: The vertex shader can apply transformations to the vertices of
 
 Look at: [Skeletal animation or deformation](https://github.com/Falmouth-Games-Academy/comp220-wiki/wiki/Skeletal-animation-or-deformation) on the wiki for more info about mesh deformation for animation with bones
 
-## How they Work
-
-
 ## The different uses for vertex shaders
 Animating simple foliage (such as grass, leaves, bushes...ect)
 
