@@ -11,7 +11,27 @@
 
 
 #** Procedural geometry**
-Procedural geometry generation is a method to automatically create a set of complex shape(s) using certain set of rules or algorithms. One of the most common example is Fractal generation. 
+Procedural geometry generation is a method to automatically create a set of complex shape(s) using certain set of rules or algorithms. These rules are dependent on the plane of creation, if the plane exists only in 2 dimensions then the generation follows the rules of Euclidean Geometry made of 5 axioms and 5 postulates;
+
+Axioms
+<ol>
+<li>Things which are equal to the same thing are also equal to one another.</li>
+<li>If equals are added to equals, the whole are equal.</li>
+<li>If equals be subtracted from equals, the remainders are equal.</li>
+<li>Things which coincide with one another are equal to one another.</li>
+<li>The whole is greater than the part.</li>
+</ol>
+
+Postulates
+<ol>
+<li>To draw a line from any point to any point.</li>
+<li>To produce a finite straight line continuously in a straight line.</li>
+<li>To describe a circle with any center and distance.</li>
+<li>That all right angles are equal to one another.</li>
+<li>That, if a straight line falling on two straight lines make the interior angles on the same side less than two right angles, the two straight lines, if produced indefinitely, meet on that side of which are the angles less than the two right angles.</li>
+</ol>
+
+#One of the most common example is Fractal generation. 
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR40Z0YVni3ZaIOE5RI3QntK8feRKF7c51J4E2z9Ueh9RSTU70uMA)
 ![](https://cp4space.files.wordpress.com/2013/05/tetrahedron.png)
