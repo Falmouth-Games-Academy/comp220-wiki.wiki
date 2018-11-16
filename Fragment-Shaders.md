@@ -12,6 +12,9 @@ In simpler terms: The fragment shader is in charge of colouring the pixels betwe
 
 Fragment shaders are Important for bringing in textures and applying the textures to models.
 
+#### See also:
+- [[Textures]]
+
 ## The different uses for fragment shaders
 Fragment shaders are great for creating coloured and lighting effects.
 
