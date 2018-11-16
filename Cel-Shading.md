@@ -70,6 +70,7 @@ Another game that had cel shading was Afro Samurai that was based on the anime w
 
 ![Afro Samurai](https://raw.githubusercontent.com/Falmouth-Games-Academy/comp220-wiki/master/AfroSamurai.jpg)
   
+Comic Book Style Cel Shading Unity Example - https://www.reddit.com/r/Unity3D/comments/817our/old_school_comic_book_style_toon_shader/
 ### Resources
 * [Cel shading code example.](http://sunandblackcat.com/tipFullView.php?l=eng&topicid=15)
 * [Cel Shading tutorial.](http://nehe.gamedev.net/tutorial/cel_shading/25001/)
