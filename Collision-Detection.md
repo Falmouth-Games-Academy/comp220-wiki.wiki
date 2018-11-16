@@ -13,7 +13,7 @@ Detection is the first and most ubiquitous step of collision detection. This inv
 
 Axis Aligned Bounding Boxes require a cuboid bounding volume that is aligned with the axes of the game. Once these are in place, collision can be detected by simply checking each axis for overlap with another object's axes. The largest downside of AABB is that the bounding box has to be recalculated whenever its object rotates
 
-```
+```C++
 public static boolean checkCollision(ObjectBox a, ObjectBox b){
 {
    //check the X axis
