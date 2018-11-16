@@ -1,6 +1,6 @@
 ## General
 <p float="left">
-<img src="http://forums.newtek.com/attachment.php?attachmentid=103581&stc=1&d=1334695445" width="400" height="400">
+<img src="http://forums.newtek.com/attachment.php?attachmentid=103581&stc=1&d=1334695445">
 </p>
 
 
