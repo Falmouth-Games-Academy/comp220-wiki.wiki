@@ -14,10 +14,87 @@ There are four important attributes for a particle: Position, velocity, colour a
 
 
 ## Method
+The general sequence for a particle emitter is as follows:  
 
+* Create a list of particles.
+* Each frame, create new particles and update already existing ones.
+* This will include moving particles, changing their colour and killing ones that have reached the end of their life.
+* Repeat this for the duration of the effect.
+
+```C++
+GLuint num_new_particles = 2; //Number of new particles to make each update
+
+// Add new particles
+for (GLuint i = 0; i < num_new_particles; ++i)
+{
+    CreateNewParticle(); //Create a new particle
+}
+
+// Update all particles
+for (GLuint i = 0; i < num_particles; ++i)
+{
+    Particle p = particles[i];
+    p.Life -= deltaTime; // reduce life
+
+    //If particle is alive, then update it
+    if (p.Life > 0.0f)
+    {	
+        p.Position -= p.Velocity * deltaTime; //Update Position
+        p.Color.a -= deltaTime * 2.5; //Update colour (in this example, the transparency)
+    }
+}  
+```
+
+[Source](https://learnopengl.com/In-Practice/2D-Game/Particles)
 
 ## Considerations
+If new particles are continually created, there will be thousands of instantiations over the duration of the particle system, which is a highly inefficient method. To fix this, particles that die can be deactivated, rather than destroyed, and then re-enabled when a new particle is needed. This means that there are only ever a (relatively) small number of particles which are constantly reused.
 
+```C++
+GLuint nr_new_particles = 2;
+
+// Add new particles
+for (GLuint i = 0; i < nr_new_particles; ++i)
+{
+    int unusedParticle = FirstUnusedParticle(); //This time, when we need to make a new particle, we find the first dead 
+                                                //particle.
+
+    RespawnParticle(particles[unusedParticle]); //We then respawn the first dead particle.
+}
+
+GLuint lastUsedParticle = 0; //The last particle that was re-used.
+
+//Get the first particle that is not in use.
+GLuint FirstUnusedParticle() 
+{
+    // Search from last used particle, this will usually return almost instantly
+    for (GLuint i = lastUsedParticle; i < nr_particles; ++i)
+    {
+        //If the particle is dead it can be reused.
+        if (particles[i].Life <= 0.0f)
+        {
+            lastUsedParticle = i;
+            return i;
+        }
+    }
+
+    return 0; //If we reach this point, no particle has been found. A linear search could be added to double check after 
+              //checking from the last used particle   
+}
+
+//Take a particle and respawn it with new values for it's attributes.
+void RespawnParticle(Particle particle)
+{
+    particle.Position = newPosition;
+    particle.Color = newColour;
+    particle.Life = newLife;
+    particle.Velocity = newVelocity;
+}  
+
+```
+
+[Source](https://learnopengl.com/In-Practice/2D-Game/Particles)
+Note: The Update function does not need to change.
 
 ### Code Examples
 https://learnopengl.com/In-Practice/2D-Game/Particles
