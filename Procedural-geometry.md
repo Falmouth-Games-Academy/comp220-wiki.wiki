@@ -1,16 +1,9 @@
+<img src="https://img00.deviantart.net/b94e/i/2010/211/a/f/dodecahedron___menger_sponge_by_krzysztofmarczak.png" width="500" height="500">
 
-![Menger spounge](https://img00.deviantart.net/b94e/i/2010/211/a/f/dodecahedron___menger_sponge_by_krzysztofmarczak.png)
-
-
-
+<img src="https://bp.io/fugu/old/gallery/fugu_plant.png" width="500" height="500">
 
 
-
-
-![](https://bp.io/fugu/old/gallery/fugu_plant.png)
-
-
-#** Procedural geometry**
+# Procedural geometry
 Procedural geometry generation is a method to automatically create a set of complex shape(s) using certain set of rules or algorithms. These rules are dependent on the plane of creation, if the plane exists only in 2 dimensions then the generation follows the rules of Euclidean Geometry made of 5 axioms and 5 postulates;
 
 Axioms
@@ -31,7 +24,7 @@ Postulates
 <li>That, if a straight line falling on two straight lines make the interior angles on the same side less than two right angles, the two straight lines, if produced indefinitely, meet on that side of which are the angles less than the two right angles.</li>
 </ol>
 
-#One of the most common example is Fractal generation. 
+# One of the most common example is Fractal generation. 
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR40Z0YVni3ZaIOE5RI3QntK8feRKF7c51J4E2z9Ueh9RSTU70uMA)
 ![](https://cp4space.files.wordpress.com/2013/05/tetrahedron.png)
@@ -42,18 +35,14 @@ Postulates
 You can make fractal in 3D space as well. Common example is the **Menger sponge**. The rules are: you create a cube, then divide every faces of the cube into 9 squares (this will sub-divide the cube into 27 smaller pieces), remove the small cube on the center each face, remove the cube at the very center of the sphere too, and repeat the same procedure for the remaining cubes.
   
 
-**#  How this relates to my project#**
+# How this relates to my project
 Procedural geometry is central to my project, as my 3D scene will contain morphing 3D shapes that the user can interact with. I am very interested in using pure geometric shapes that reflect forms and patterns found in the natural world, rather than artist interpretations. 
 
 ![](https://en.wikipedia.org/wiki/Sierpinski_triangle#/media/File:Random_Sierpinski_Triangle_animation.gif)
-              
-**# Implementation of a sierpinski triangle#**
 
-[http://www.oftenpaper.net/](resource )
-
-
-# **Procedural geometry tutorial**
-http://horde3d.org/wiki/index.php5?title=Procedurally_generated_geometry_tutorial
+# Resources
+[Implementation of a sierpinski triangle](http://www.oftenpaper.net/)  
+[Procedural geometry tutorial](http://horde3d.org/wiki/index.php5?title=Procedurally_generated_geometry_tutorial)  
 
 
 
