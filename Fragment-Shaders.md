@@ -15,3 +15,11 @@ In simpler terms: The fragment shader is in charge of colouring the pixels betwe
 
 ## The different uses for fragment shaders
 Fragment shaders are great for creating coloured and lighting effects.
+
+Blinn Phong Shading
+
+![](http://www.cb.uu.se/~johan/grafik1_2014/images/blinn_phong_normalized.png)
+
+Toon Shading/Cel shading
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Celshading_teapot_large.png/700px-Celshading_teapot_large.png)
