@@ -50,12 +50,13 @@ An example of Shadow rendering, used to render Shadow and his shadow. This effec
 _Sonic Adventure 2, Sonic Team (SEGA), 2001, (Source: [5])_  
 An older example of Shadow rendering. This effect was most likely achieved with **shadow volumes**, which could be why he's such a quiet hedgehog. Note the detached primitives in his shadow, likely the result of the projection of a highly simplified mesh attached to his limbs to reduce performance costs.  
 
-### Resources
+### References
 [1] https://www.gamewatcher.com/news/2017-19-09-shadow-the-hedgehog-is-the-fourth-playable-character-in-sonic-forces, accessed 16/11/2018  
 [2] https://developer.nvidia.com/sites/all/modules/custom/gpugems/books/GPUGems/gpugems_ch09.html  
 [3] http://ogldev.atspace.co.uk/www/tutorial40/tutorial40.html  
 [4] http://www.opengl-tutorial.org/intermediate-tutorials/tutorial-16-shadow-mapping/  
 [5] http://selan.jbcomptech.com:81/ev0206/nexus.php?x=videogames&s=sonicadv2  
 
-* OpenGL - [Shadow casting tutorial](https://learnopengl.com/Advanced-Lighting/Shadows/Shadow-Mapping)  
-* OpenGL - [Alternative shadow mapping tutorial](http://www.opengl-tutorial.org/intermediate-tutorials/tutorial-16-shadow-mapping/)  
+### Resources
+* [Shadow casting tutorial](https://learnopengl.com/Advanced-Lighting/Shadows/Shadow-Mapping)  
+* [Alternative shadow mapping tutorial](http://www.opengl-tutorial.org/intermediate-tutorials/tutorial-16-shadow-mapping/)  
