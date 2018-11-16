@@ -9,4 +9,5 @@ Gouraud shading uses the shading normal (Surface normals are perpendicular (90 d
 # Phong shading
 Phong shading is the most intensive technique but will produce the most realistic lighting and coloration. Phong shading is a more accurate version of Gouraud shading at short. They share the same principles but phong shading considers the surface geometry, light points, local modeling and specular exists 
 
+(https://www.pcmag.com/g00/3_c-7x78x78x78.qdnbh.dpn_/c-7NPSFQIFVT0x24iuuqtx3ax2fx2fx78x78x78.qdnbh.dpnx2ffodzdmpqfejb_jnbhftx2f_TIBEJOH.HJGx3fj21d.nbslx3djnbhf_$/$/$)
 (https://www.pcmag.com/encyclopedia/term/43294/flat-shading)
