@@ -54,6 +54,8 @@ f 8/11/7 7/12/7 6/10/7
 f 1/2/8 2/9/8 3/13/8
 f 1/2/8 3/13/8 4/14/8
 ```
+_Blender Object File (source: http://www.opengl-tutorial.org/beginners-tutorials/tutorial-7-model-loading/#example-obj-file Accessed: 16/11/2018)_   
+
 Let's take a quick look at what the different lines represent.
 * lines starting with # are comments
 * usemtl and mtllib describe the look of the model
@@ -126,6 +128,7 @@ that are stored in the normals on each loop.  */
     }
 }
 ```
+_Loading OBJ Example (source: http://www.opengl-tutorial.org/beginners-tutorials/tutorial-7-model-loading/#example-obj-file Accessed: 16/11/2018) Comments added by this page's creator_  
 
 With this function created we can now load in a model, this example assumes the model is called model.obj.
 
