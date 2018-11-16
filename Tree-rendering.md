@@ -1,6 +1,7 @@
 ## General
 <img src="http://forums.newtek.com/attachment.php?attachmentid=103581&stc=1&d=1334695445" width="400" height="400">
-Rendering trees is a complex task as it requires lots and lots of leaves and branches and complex lighting interrelations. Tree trunks and branches are being a 3D model and leaves are texture billboards. Lighting, in this case, is a challenge, as one has to consider how to make it look more realistic if using the natural light i.e. sun. For more in-depth detail about how it works and how to implement it, look at the "Resources" header with papers for rendering trees. Also, look at Speed Tree for tutorials and documentation for different approaches: 
+</p>
+Rendering trees is a complex task as it requires lots and lots of leaves and branches and complex lighting interrelations. Tree trunks and branches are being a 3D model and leaves are texture billboards. Lighting, in this case, is a challenge, as one has to consider how to make it look more realistic if using the natural light i.e. sun as shown in the picture above. For more in-depth detail about how it works and how to implement it, look at the "Resources" header with papers for rendering trees. Also, look at Speed Tree for tutorials and documentation for different approaches: 
 https://store.speedtree.com/
 
 ## Resources
