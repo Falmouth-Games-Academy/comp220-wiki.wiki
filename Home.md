@@ -24,24 +24,23 @@ The focus of the wiki is to provide community area for students to collect and d
 * [[Vertex Shaders]]
 * [[Fragment Shaders]]
 
-### Effects
-#### Animation
+### Animation
 * [[Skeletal animation]]
 * [[Vertex Animation]]
 
-#### Lighting and shadows
+### Lighting and shadows
 * [[Shadow rendering]]
 * [[Lighting]]
 
-#### Environment
+### Environment
 * [[Skyboxes]]
 * [[Tree rendering]]
 
-#### Texture
+### Texturing
 * [[Textures]]
 * [[Parallax Displacement Mapping]]
 
-#### Special effects
+### Special effects
 * [[Cel shading]]
 * [[Water rendering]]
 * [[Particle Effects]]
