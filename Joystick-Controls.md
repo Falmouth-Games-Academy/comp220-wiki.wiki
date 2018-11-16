@@ -48,7 +48,7 @@ Next is seeing if there is a controller connected
         }
 ```
 
-Here is a very basic example of how various inputs of a controller can be handled:
+Here is a very basic example of how various inputs of a controller can be handled using SDL:
 ```cpp
                 // Poll for the events which have happened in this frame
 		while (SDL_PollEvent(&event))
