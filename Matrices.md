@@ -41,4 +41,5 @@ When this transformation is applied to a vector, it results in every axis becomi
 
 # References
 [1] http://www.codinglabs.net/article_world_view_projection_matrix.aspx
+
 [2] http://www.sharetechnote.com/html/EngMath_Matrix_AffineMapping.html#Identity
