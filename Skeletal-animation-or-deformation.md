@@ -3,7 +3,7 @@ Skeletal animation is an animation technique that has two parts a surface to put
 ## Description
 Skeletal animation is made up of “bones” that are connected to each other when you move a bone you also move all the child bones connected to it when you transform each bone you can create different poses for the skeleton while this allow for animation to be done easier they require more processor time then other types of animation.
 ## Examples
-Runescape
+example of Skeletal animation in Runescape
 
 ![Runescape](http://img2.wikia.nocookie.net/__cb20130415182317/runescape/images/8/88/Swagger_Stick_running.gif)
 ## Resources
