@@ -51,8 +51,7 @@ Next is seeing if there is a controller connected
 ### Game Examples
 ![Joystick](https://raw.githubusercontent.com/Falmouth-Games-Academy/comp220-wiki/master/Joystick.jpg)
 (Source:https://www.rxbrad.com/2016/10/arcade-cabinetcontrol-panel.html)
-Above is what controls used to be like for gaming but as gaming has evolved more types of controllers are now available,
-such as PlayStation and Xbox controllers which are hand held and not attached to the machine like old school joystick controls, some gamers still use Joystick controllers when playing fighting games but these are now improved upon such as being able to plug them into a PC via USB.
+Above is what controls for arcade machines to be like but as gaming has evolved and been improved more types of controllers are now available, such as PlayStation and Xbox controllers which are hand held and not attached to the machine like old school joystick controls, some gamers still use Joystick controllers when playing fighting games but these are now improved upon such as being able to plug them into a PC via USB.
 ### Resources
 * [SDL GameController Wiki](https://wiki.libsdl.org/CategoryGameController)
 * [SDL_ControllerAxisEvent Wiki](https://wiki.libsdl.org/SDL_ControllerAxisEvent)
