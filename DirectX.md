@@ -14,10 +14,11 @@ This latter feature is key, as developers can squeeze every ounce of performance
 
 ![](https://www.windowslatest.com/wp-content/uploads/2017/10/Direct-X-9-Download.jpg)
 
-#Uses
+# Uses
 DirectX has many sub-branches that expand into other audio/graphical related software such as Direct2D, audio-related software such as xAudio or even xInput that describes how to use the XInput API to interact with the Xbox 360 Controller when it is connected to a Windows computer. DirectX provides means to display graphics, play sound and even listen to controller inputs to allow the system to access these features without outsourcing from 3rd party developers and provides means to play and develop video games.
 
-#Development Cycle
+# Development Cycle
+
 DirectX has gone through many stages in its iterative cycle, starting from DirectX9 which was created in 2002 and was made to work on Windows XP and this was the first version to include Pixel Shader 2.0. 
 
 Followed by DirectX 10 which had many sub-versions but included [1]"support for cube map arrays, separate blend modes per-MRT, coverage mask export from a pixel shader, ability to run pixel shader per sample, access to multi-sampled depth buffers". Here is the list for full features included in DirectX10;
