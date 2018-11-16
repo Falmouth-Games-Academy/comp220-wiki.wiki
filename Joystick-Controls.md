@@ -1,3 +1,29 @@
+### Intoduction
+Joystick controls for games are now expected in this day and age, below will be some coding examples and some game examples.
+
+### Code Examples
+http://lazyfoo.net/tutorials/SDL/19_gamepads_and_joysticks/index.php
+The above link is to a tutorial which will go through how to code Joystick/Gamepad controls.
+
+The tutorial starts with setting the data type for the SDL_Joystick.
+```
+//Game Controller 1 handler
+SDL_Joystick* gGameController = NULL;
+```
+After setting the Data type next is initializing the joystick, if this is not done the controller will not work.
+```
+bool init()
+{
+    //Initialization flag
+    bool success = true;
+
+    //Initialize SDL
+    if( SDL_Init( SDL_INIT_VIDEO | SDL_INIT_JOYSTICK ) < 0 )
+    {
+        printf( "SDL could not initialize! SDL Error: %s\n", SDL_GetError() );
+        success = false;
+    }
+```
 ### Resources
 * [SDL GameController Wiki](https://wiki.libsdl.org/CategoryGameController)
 * [SDL_ControllerAxisEvent Wiki](https://wiki.libsdl.org/SDL_ControllerAxisEvent)
