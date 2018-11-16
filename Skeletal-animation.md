@@ -8,6 +8,8 @@ example of Skeletal animation in Runescape
 ![Runescape](http://img2.wikia.nocookie.net/__cb20130415182317/runescape/images/8/88/Swagger_Stick_running.gif)
 ## Resources
 
+example of mesh deformation
+
 * Mesh Deformation - [How to Properly Rig Your Characters for Animation](http://www.peachpit.com/articles/article.aspx?p=483793&seqNum=3)
 
 * Wulverblade - [Frame vs. Mesh Animations](http://wulverblade.com/frame-vs-mesh-animations/)
