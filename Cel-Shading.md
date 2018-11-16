@@ -60,7 +60,7 @@ _Okami_ is similar, except the outlines are much larger and cover not only the c
 ### Comic Book Style Cel Shading
 ![Okami, 2005 by Clover Studios (Capcom)](https://raw.githubusercontent.com/Falmouth-Games-Academy/comp220-wiki/master/SpiderMan.jpg)
 
-Games such as Spider-man Ultimate used cel shading, but did it in a comic book style which fitted the game better.
+Games such as Spider-man Ultimate used cel shading, but did it in a comic book style which fitted the game better other spider man games have used cel shading like Spider-man Unlimited  , both of these games used cel shading but have a comic book style to it such as sharp outlines and block coloring.  
 ### Resources
 * [Cel shading code example.](http://sunandblackcat.com/tipFullView.php?l=eng&topicid=15)
 * [Cel Shading tutorial.](http://nehe.gamedev.net/tutorial/cel_shading/25001/)
