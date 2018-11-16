@@ -24,6 +24,29 @@ bool init()
         success = false;
     }
 ```
+Next is seeing if there is a controller connected
+```
+ //Set texture filtering to linear
+        if( !SDL_SetHint( SDL_HINT_RENDER_SCALE_QUALITY, "1" ) )
+        {
+            printf( "Warning: Linear texture filtering not enabled!" );
+        }
+
+        //Check for joysticks
+        if( SDL_NumJoysticks() < 1 )
+        {
+            printf( "Warning: No joysticks connected!\n" );
+        }
+        else
+        {
+            //Load joystick
+            gGameController = SDL_JoystickOpen( 0 );
+            if( gGameController == NULL )
+            {
+                printf( "Warning: Unable to open game controller! SDL Error: %s\n", SDL_GetError() );
+            }
+        }
+```
 ### Resources
 * [SDL GameController Wiki](https://wiki.libsdl.org/CategoryGameController)
 * [SDL_ControllerAxisEvent Wiki](https://wiki.libsdl.org/SDL_ControllerAxisEvent)
