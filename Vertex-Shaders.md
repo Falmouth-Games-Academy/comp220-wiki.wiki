@@ -11,12 +11,18 @@ Look at: [Skeletal animation or deformation](https://github.com/Falmouth-Games-A
 ## The different uses for vertex shaders
 Animating simple foliage (such as grass, leaves, bushes...ect)
 
+[Image from lindenreid.wordpress.com](https://lindenreid.wordpress.com/2018/01/07/waving-grass-shader-in-unity/)
+
 ![Animated grass](https://lindenreid.files.wordpress.com/2018/01/grass2.gif?w=525&h=348&crop=1&zoom=2)
 
 Simple liquid animations (such as water, lava, bottled liquids...ect)
 
+[Image from lindenreid.wordpress.com](https://lindenreid.wordpress.com/2017/12/15/simple-water-shader-in-unity/)
+
 ![Animated Water](https://lindenreid.files.wordpress.com/2017/12/rotate.gif?w=577&h=323&crop=1&zoom=2)
 
 Animating simple creatures (like fish, butterflies, insects, birds...ect)
+
+[Image from https://www.artstation.com/artwork/4QdZL](https://www.artstation.com/artwork/4QdZL)
 
 ![Animated Fish](https://cdnb.artstation.com/p/assets/images/images/008/071/999/original/alex-sanchez-oceanenvironment-fishshader.gif?1510273519)
