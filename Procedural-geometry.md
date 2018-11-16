@@ -24,7 +24,7 @@ Postulates
 <li>That all right angles are equal to one another.</li>
 <li>That, if a straight line falling on two straight lines make the interior angles on the same side less than two right angles, the two straight lines, if produced indefinitely, meet on that side of which are the angles less than the two right angles.</li>
 </ol>
-
+Euclid's work is laid out in "The Elements" a book that works through each of his axioms and postulates. The issue with Euclidian geometry is that is cannot function in a curved plane, this is why Euclidian geometry cannot work in 3D procedural geometry. 
 # One of the most common example is Fractal generation. 
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR40Z0YVni3ZaIOE5RI3QntK8feRKF7c51J4E2z9Ueh9RSTU70uMA)
