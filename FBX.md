@@ -1,5 +1,6 @@
 ### Introduction
-FBX is a 3D file format that started as a replacement for Canadian company Kaydara's Filmbox which is software that can record data from motion capture devices,FBX file format was released 1996 with Filmbox 1.5 FBX was developed by Autodesk
+FBX is a 3D file format that started as a replacement for Canadian company Kaydara's Filmbox which is software that can record data from motion capture devices,FBX file format was released 1996 with Filmbox 1.5 FBX was developed by Autodesk.
+
 More About FBX - https://en.wikipedia.org/wiki/FBX
 ![Joystick](https://raw.githubusercontent.com/Falmouth-Games-Academy/comp220-wiki/master/Autodesk.png)
 (Source:https://www.dream3d.co.uk/autodesk-software/)
