@@ -1,7 +1,8 @@
-<img src="https://img00.deviantart.net/b94e/i/2010/211/a/f/dodecahedron___menger_sponge_by_krzysztofmarczak.png" width="500" height="500">
+<p float="left">
+<img src="https://img00.deviantart.net/b94e/i/2010/211/a/f/dodecahedron___menger_sponge_by_krzysztofmarczak.png" width="400" height="400">
 
-<img src="https://bp.io/fugu/old/gallery/fugu_plant.png" width="500" height="500">
-
+<img src="https://bp.io/fugu/old/gallery/fugu_plant.png" width="400" height="400">
+</p>
 
 # Procedural geometry
 Procedural geometry generation is a method to automatically create a set of complex shape(s) using certain set of rules or algorithms. These rules are dependent on the plane of creation, if the plane exists only in 2 dimensions then the generation follows the rules of Euclidean Geometry made of 5 axioms and 5 postulates;
