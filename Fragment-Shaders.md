@@ -17,8 +17,12 @@ Fragment shaders are great for creating coloured and lighting effects.
 
 Blinn Phong Shading
 
+[Image from Link](https://studentportalen.uu.se/portal/portal/uusp/student/webpage?uusp.portalpage=true&mode=webpage301762&toolMode=studentUse&entityId=121884&toolAttachmentId=301762)
+
 ![](http://www.cb.uu.se/~johan/grafik1_2014/images/blinn_phong_normalized.png)
 
 Toon Shading/Cel shading
+
+[Image from Link](https://en.wikipedia.org/wiki/Cel_shading)
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Celshading_teapot_large.png/700px-Celshading_teapot_large.png)
