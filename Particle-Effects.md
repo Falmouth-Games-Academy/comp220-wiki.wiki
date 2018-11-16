@@ -19,6 +19,19 @@ There are four important attributes for a particle: Position, velocity, colour a
 ## Considerations
 
 
+### Code Examples
+https://learnopengl.com/In-Practice/2D-Game/Particles
+The following website has many code examples some are below
+
+``` struct Particle {
+    glm::vec2 Position, Velocity;
+    glm::vec4 Color;
+    GLfloat Life;
+  
+    Particle() 
+      : Position(0.0f), Velocity(0.0f), Color(1.0f), Life(0.0f) { }
+};    
+```
 # Resources
 * [Particles/Instancing tutorial](http://www.opengl-tutorial.org/intermediate-tutorials/billboards-particles/particles-instancing/)
 * [LearnOpenGL Particles  Tutorial](https://learnopengl.com/In-Practice/2D-Game/Particles)
