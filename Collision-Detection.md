@@ -48,6 +48,6 @@ However, more advanced effects can be simulated, such as objects sliding along a
 # Links
 [Collision Detection - Kasper Fauerby](http://www.peroxide.dk/papers/collision/collision.pdf)  
 [2D Collision with OpenGL](https://learnopengl.com/In-Practice/2D-Game/Collisions/Collision-detection)  
-[3D Collision with OpenGL](http://nehe.gamedev.net/tutorial/collision_detection/17005/)
-[AABB Creation](http://www.gamasutra.com/view/feature/131833/when_two_hearts_collide_.php)
-[AABB Implementation](https://gamedev.stackexchange.com/questions/60505/how-to-check-for-cube-collisions)  
+[3D Collision with OpenGL](http://nehe.gamedev.net/tutorial/collision_detection/17005/)  
+[AABB Creation](http://www.gamasutra.com/view/feature/131833/when_two_hearts_collide_.php)  
+[AABB Implementation](https://gamedev.stackexchange.com/questions/60505/how-to-check-for-cube-collisions)    
