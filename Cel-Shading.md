@@ -69,6 +69,7 @@ Games such as Spider-man Ultimate used cel shading, but did it in a comic book s
 Another game that had cel shading was Afro Samurai that was based on the anime which used cel shading but in an anime style which was quite unique when the game released in 2009, another game was planned to be released epsiodically but was cancelled due to bad fan reception. 
 
 ![Afro Samurai](https://raw.githubusercontent.com/Falmouth-Games-Academy/comp220-wiki/master/AfroSamurai.jpg)
+(Source:https://downloadgameps3.com/afro-samurai-ps3-iso/)
   
 Comic Book Style Cel Shading Unity Example - https://www.reddit.com/r/Unity3D/comments/817our/old_school_comic_book_style_toon_shader/
 ### Resources
