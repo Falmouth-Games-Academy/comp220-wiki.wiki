@@ -5,3 +5,4 @@ Normal maps work by effecting the way light is calculated in relation to the obj
 ![Joystick](https://raw.githubusercontent.com/Falmouth-Games-Academy/comp220-wiki/master/BumpShadingDiagram.png)
 (Source: https://docs.unity3d.com/Manual/StandardShaderMaterialParameterNormalMap.html)
 
+In the diagram above, the black lines represent the faces of a Low-Poly 3D model. The green line represents how the 3D model is perceived once an example normal map is applied, each orange arrow protruding from the green line represents a single texel slice of the example normal map.
