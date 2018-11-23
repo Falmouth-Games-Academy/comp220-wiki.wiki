@@ -39,6 +39,7 @@ The focus of the wiki is to provide community area for students to collect and d
 ### Texturing
 * [[Textures]]
 * [[Parallax Displacement Mapping]]
+* [[Normal Mapping]]
 
 ### Special effects
 * [[Cel shading]]
