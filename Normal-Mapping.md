@@ -6,3 +6,4 @@ Normal maps work by effecting the way light is calculated in relation to the obj
 
 ![Joystick](https://raw.githubusercontent.com/Falmouth-Games-Academy/comp220-wiki/master/BumpShadingDiagram.png)
 (Source: https://docs.unity3d.com/Manual/StandardShaderMaterialParameterNormalMap.html)
+
