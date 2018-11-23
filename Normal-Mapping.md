@@ -6,3 +6,5 @@ Normal maps work by effecting the way light is calculated in relation to the obj
 (Source: https://docs.unity3d.com/Manual/StandardShaderMaterialParameterNormalMap.html)
 
 In the diagram above, the black lines represent the faces of a Low-Poly 3D model. The green line represents how the 3D model is perceived once an example normal map is applied, each orange arrow protruding from the green line represents a single texel slice of the example normal map.
+
+The coloured boxes below show each texel slice of the normal map, with the protruding orange lines showing how each colour deviates a normal on the original 3D object.
